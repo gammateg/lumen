@@ -1,6 +1,7 @@
 [package]
 name = "lumen"
 version = "0.6.0"
+license = "MIT"
 default-run = "lumen"
 edition = "2024"
 
