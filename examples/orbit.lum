@@ -1,0 +1,50 @@
+// Orbit / studio toy
+camera 3.2 3.45 7 0 1.65 0 34
+sky 271066 9d47bb
+sun -4 6 4 ffeade 1.5
+rim 42bfff 1.6
+mat stage 201338 .32 .29 0
+mat shell ffa124 .22 .28 0
+mat milk fff4de .1 .32 0
+mat ink 10132a .48 .24 0
+mat glass 090c21 .34 .18 0
+mat ice 22eeff 0 .2 4
+mat pink ff2363 0 .2 3
+mat steel 998eae .88 .18 0
+floor stage
+cyl ink 0 .13 0 1.6 .26 .09
+ring ice 0 .14 0 1.59 .018
+cyl steel 0 .27 0 1.45 .08 .035
+cyl ink 0 .33 0 1.39 .08 .035
+repeat i 32
+ let t i*360/32
+ box shell sin(t)*1.25 .37 cos(t)*1.25 .035 .012 .12 .005 0 t 0
+end
+// chassis
+box shell 0 1.23 0 1.24 1.04 1 .31
+box ink 0 1.28 .47 .68 .36 .12 .055
+repeat i 4
+ box ice i*.13-.195 1.28 .535 .078 .18 .02 .009
+end
+cyl ink 0 1.8 0 .38 .44 .04
+ring steel 0 1.76 0 .4 .046
+box shell 0 2.37 0 2.21 1.34 1.44 .42
+box ink 0 2.37 .522 1.98 1.09 .57 .28
+box glass 0 2.37 .61 1.88 .985 .47 .23
+repeat i 2
+ let x i*2-1
+ capsule ice x*.37 2.4 .842 .068 .186
+ box pink x*.61 2.23 .832 .142 .032 .038 .014
+ cyl ink x*1.1 2.38 0 .42 .19 .045 0 0 90
+ cyl milk x*1.22 2.38 0 .35 .16 .055 0 0 90
+ cyl shell x*1.31 2.38 0 .22 .06 .025 0 0 90
+ sphere ink x*.69 1.46 0 .204
+ capsule milk x*.89 1.22 0 .185 .37 0 0 x*26
+ sphere ink x 1 .01 .196
+ box milk x*.378 .601 .11 .632 .458 .89 .19
+ box ink x*.378 .474 .13 .642 .19 .897 .094
+end
+cyl ink .51 3.05 0 .126 .12 .035
+capsule steel .56 3.24 0 .037 .4 0 0 -18
+sphere pink .63 3.45 0 .127
+

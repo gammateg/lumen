@@ -1,0 +1,26 @@
+// PNG albedo + roughness. Изразцы на фартуке кухни
+camera 1.65 1.94 3.94 0 .99 0 36
+sky 375b81 f9ebdb
+sun -4 5 4 fff0db 1.64
+optics 1 .072 .011 .004
+mat tiles ffffff 0 .31 0
+texture tiles ceramic.png .68 roughness.png
+mat wood_oak 985b39 0 .61 0
+mat stone_light d2cabc 0 .66 0
+mat brass c58139 .79 .245 0
+mat pear 216663 .1 .19 0
+box tiles 0 1.52 -.879 10 5 .129 .01
+box wood_oak 0 .405 .08 8 .135 2.26 .013
+box stone_light 0 0 .07 8 .69 2.25 .01
+box wood_oak 0 .547 -.762 8 .15 .099 .009
+cyl brass 0 .518 0 .47 .09 .024
+sphere pear 0 .978 0 .445
+cyl pear 0 1.429 0 .131 .423 .04
+ring brass 0 1.621 0 .134 .025
+ring brass .367 1.255 0 .237 .035 90 0 0
+cyl stone_light -.73 .695 .048 .208 .448 .033
+cyl brass -.73 .923 .048 .217 .036 .009
+sphere brass -.73 .972 .048 .044
+cyl stone_light .744 .615 .133 .156 .282 .021
+ring brass .744 .756 .133 .15 .009
+ring stone_light .91 .63 .133 .083 .02 90 0 0
